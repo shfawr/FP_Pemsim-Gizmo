@@ -1,0 +1,40 @@
+{
+  "design": "Fixed n20, substreams101-120, two candidates; not pooled with main experiment",
+  "summary": [
+    {
+      "id": "C47",
+      "replications": 20,
+      "substreams": "101-120",
+      "mean": 392.92333333333335,
+      "CI_low": 391.7147864791584,
+      "CI_high": 394.1318801875083,
+      "B2_mean": 1.3243794456263887,
+      "B2_CI_low": 1.3105499425580982,
+      "B2_CI_high": 1.338208948694679,
+      "target_supported": true
+    },
+    {
+      "id": "C63",
+      "replications": 20,
+      "substreams": "101-120",
+      "mean": 397.71,
+      "CI_low": 396.4976858262025,
+      "CI_high": 398.9223141737975,
+      "B2_mean": 1.9011039335822897,
+      "B2_CI_low": 1.874011101232936,
+      "B2_CI_high": 1.9281967659316435,
+      "target_supported": true
+    }
+  ],
+  "C63_minus_C47_throughput": [
+    4.786666666666667,
+    4.610574262900019,
+    4.962759070433315
+  ],
+  "C63_minus_C47_B2": [
+    0.576724487955901,
+    0.5601606324727548,
+    0.5932883434390472
+  ],
+  "all_internal_checks_passed": true
+}

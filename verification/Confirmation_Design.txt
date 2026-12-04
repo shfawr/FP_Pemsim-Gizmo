@@ -1,0 +1,1 @@
+Uji konfirmasi ditetapkan sebelum melihat hasilnya: C47 danC63;20replikasi masing-masing;substream101..120;tanpa warmup/horizon/parameter lain berubah. Target CI low>=390. Uji tidak diperpanjang berdasarkan hasil. Data terpisah dari640run utama. Pemilihan kandidat didasarkan pada perbandingan sebelumnya dan hipotesis antrean vs throughput, bukan bukti peringkat global.

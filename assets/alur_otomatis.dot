@@ -1,0 +1,6 @@
+digraph G {graph [rankdir=TB,bgcolor="white",nodesep=.25,ranksep=.25];node [shape=box,style="rounded,filled",fillcolor="#EEF3F6",fontname="DejaVu Sans",fontsize=12,margin=".15,.08"];edge [color="#576F80"];a[label="Ada Gizmo dan slot mesin tersedia
+Gizmo menunggu operator loading"];b[label="Seize operator, loading 10 detik"];c[label="Release operator
+mesin otomatis bekerja 35 detik"];d[label="Tunggu ruang buffer hilir
+slot mesin tetap dipegang"];e[label="Reservasi ruang, tunggu operator
+unloading 5 detik"];f[label="Release operator dan slot mesin
+produk masuk buffer berikutnya"];a->b->c->d->e->f;}

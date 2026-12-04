@@ -1,0 +1,49 @@
+{
+  "Test_Analytic": {
+    "expected": {
+      "Station1Releases": 7557,
+      "Products": 7551
+    },
+    "actual": {
+      "Scenario": 1.0,
+      "Replication": 1.0,
+      "Station1Releases": 7557.0,
+      "Products": 7551.0
+    },
+    "pass": true
+  },
+  "Test_LoadFailure": {
+    "expected": {
+      "Finish_s": 326,
+      "FailureStart_s": 166,
+      "FailureEnd_s": 176,
+      "Products": 1
+    },
+    "actual": {
+      "Scenario": 1.0,
+      "Replication": 1.0,
+      "Finish_s": 326.0,
+      "FailureStart_s": 166.0,
+      "FailureEnd_s": 176.0,
+      "Products": 1.0
+    },
+    "pass": true
+  },
+  "Test_ManualUnloadFailureLunch": {
+    "expected": {
+      "Finish_s": 336,
+      "FailureStart_s": 52,
+      "FailureEnd_s": 72,
+      "Products": 1
+    },
+    "actual": {
+      "Scenario": 1.0,
+      "Replication": 1.0,
+      "Finish_s": 336.0,
+      "FailureStart_s": 52.0,
+      "FailureEnd_s": 72.0,
+      "Products": 1.0
+    },
+    "pass": true
+  }
+}

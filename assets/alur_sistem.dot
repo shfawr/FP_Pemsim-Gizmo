@@ -1,0 +1,9 @@
+digraph G {graph [rankdir=TB,bgcolor="white",nodesep=.25,ranksep=.25];node [shape=box,style="rounded,filled",fillcolor="#EEF3F6",fontname="DejaVu Sans",fontsize=12,margin=".15,.08"];edge [color="#576F80"];a[label="Source dan B1
+B1 selalu 4"];b[label="Station 1
+manual, parts A-B"];c[label="B2 lalu Station 2
+manual, parts C-D"];d[label="B3 lalu Station 3
+manual, part E"];e[label="B4 lalu Station 4
+mesin otomatis"];f[label="B5 lalu Station 5
+mesin otomatis"];g[label="B6 lalu Station 6
+packing, part F"];h[label="FinishedGizmo
+produk selesai dihitung"];a->b->c->d->e->f->g->h;}

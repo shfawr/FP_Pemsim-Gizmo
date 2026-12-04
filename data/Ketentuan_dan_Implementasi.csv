@@ -1,0 +1,20 @@
+area,ketentuan,halaman_buku,implementasi
+Alur,6 station berurutan,"519-520,5.1",SourceGizmo -> B1 -> Station1..6 -> FinishedGizmo
+Buffer Baseline,"B1..B6 =4,2,2,2,1,2","520,Tabel2",B1 refill event; Cap_B2..Cap_B6
+Assembly,S1/S6 U38-42s;S2/S3 U36-40s;S4/S5 35s,"521,Tabel3",Assembly_Station1/2/3/6;Station4/5
+Load/unload,10s dan5s,"520,5.1",Manual load+assembly laluUnload_S1..3;S6 agregat;autoLoad/Unload
+Resupply S1,A10s/15produk;B15s/10produk,"521,Tabel3",Resupply1;CycleCount
+Resupply S2,C20s/8;D15s/14,"521,Tabel3",Resupply2;CycleCount
+Resupply S3/S6,E30s/25;F30s/32,"521,Tabel3",Resupply3/6;CycleCount
+Operator,DedicatedS1/2/3/6;satu sharedS4/5;alternatifdua,"520,524",Operator resource;OpCount45
+TTF,"Eksponensial mean36,4.5,27,9,18menit","521,Tabel4",TTF_Station1..5;Clock busy only
+TTR,Uniform3-5;0.4-0.6;2-4;0.5-1.5;1-3menit,"521,Tabel4",TTR_Station1..5;repair perluoperator
+S6 failure,Tidak ada,521,Tidak ada BreakdownS6
+Lunch,30menit/8jam;operator pause/resume;auto boleh lanjut,520,Threshold_Istirahat;Jam_Kerja;fase4-4.5jam asumsi
+Blocking,Produk tetap di station ketika rak hilir penuh,"520,522",ReleaseThreshold;reservasi;slotmesin
+Eksperimen,2jamwarm-up+120jampengamatan;10replikasi,"523,5.3",Simulation inputs
+Alternatif,5buffer naik0/1;operator1/2;64termasukbaseline,"524,5.5",Experiments_V3;64wrappers;640runs
+CRN,Aliran terpisah per sumber acak;substreamreplikasi,"524,5.5",14sumberaktif;RandomSeed tetap;GlobalSubstreamSeed=ReplicationNumber
+Target,390Gizmo per8jamshift,522,Throughput=Finished/15
+Referensi,BaselineBanks365.7;CI364.5-366.8,523,Pembanding eksternal;belum direproduksi
+Asumsi tambahan,PrioritasS5 danwait-space-before-unload,Tidak ditetapkan lengkap,Dinyatakan eksplisit;hasil sensitivitas tersedia pada audit sebelumnya
