@@ -401,11 +401,3 @@ Seluruh 640 run utama dan 40 run konfirmasi lolos pemeriksaan internal yang ters
 | Verifikasi | Memeriksa implementasi dan perilaku model melalui pemeriksaan yang ditentukan. |
 | Validasi | Menilai kesesuaian model dengan sistem atau studi kasus untuk tujuan penggunaannya. |
 
-**Sumber dan keterlacakan:**
-
-- [S1] Jerry Banks, bab Simulation of Manufacturing and Material-Handling Systems, bagian 5 Manufacturing Example: An Assembly-line Simulation, halaman cetak 519-526, PDF tugas yang diberikan pengguna. Sistem pada 5.1, parameter Tabel 2-4, eksperimen pada 5.3-5.5, analisis referensi Tabel 6-7.
-- [S2] models/Baseline_V3.cfg, models/Experiments_V3.cfg, dan wrapper konfigurasi dalam paket ini. Kode sumber JaamSim v2026-09 yang diperiksa untuk perilaku resource, downtime, dan statistik Queue: https://github.com/jaamsim/jaamsim/tree/v2026-09/src/main/java/com/jaamsim . Rujukan teknis didasarkan pada salinan sumber lokal yang telah diperiksa.
-- [S3] data/Comparison_64.csv, Replications_640.csv, Buffer_Statistics.csv, Buffer_Occupancy_Histogram.csv, Station_Statistics.csv, dan Confirmation_Summary.csv. Angka yang dilaporkan dihitung dari hasil aktual tersebut.
-- [S4] verification/Functional_Test_Results.json, Layout_Position_Check.json, Confirmation_Results.json, serta data/Run_Verification_640.csv.
-
-Versi dokumentasi: V3, 4 Desember 2026. Pembaruan model atau data perlu diikuti pembaruan dokumentasi dan identitas versi.
