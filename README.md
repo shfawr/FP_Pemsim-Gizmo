@@ -4,14 +4,13 @@
 
 | No. | Nama | NRP |
 | --- | --- | --- |
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
+| 1 |Mahirah Yasmin Aulia Mawahib |5025241095|
+| 2 |Shifa Alya Dewi |5025241176|
+| 3 |
+Dyah Utami Kesuma Dewi |5025241186|
 
 **Mata kuliah:** Pemodelan dan Simulasi  
-**Perangkat lunak:** JaamSim 2026-09  
-**Versi model:** V3  
-**Tanggal dokumentasi:** 4 Desember 2026
+**Tools:** JaamSim 2026-09  
 
 ## Ringkasan
 
