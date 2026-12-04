@@ -33,7 +33,7 @@ Studi ini memodelkan sistem produksi Gizmo menggunakan JaamSim untuk mengevaluas
 - [14. Pemetaan Data untuk Pengolahan Hasil](#14-pemetaan-data-untuk-pengolahan-hasil)
 - [15. Prosedur Reproduksi dan Pengelolaan Repository](#15-prosedur-reproduksi-dan-pengelolaan-repository)
 - [16. Verifikasi Model dan Klarifikasi Metodologis](#16-verifikasi-model-dan-klarifikasi-metodologis)
-- [17. Kesimpulan, Glosarium, dan Daftar Sumber](#17-kesimpulan-glosarium-dan-daftar-sumber)
+- [17. Kesimpulan dan Glosarium](#17-kesimpulan-glosarium-dan-daftar-sumber)
 
 **Akses berkas utama:** [Baseline](models/Baseline_V3.cfg), [C47 rekomendasi](models/Recommended_C47.cfg), [C63 pembanding](models/Comparison_C63.cfg), [perbandingan 64 konfigurasi](data/Comparison_64.csv), dan [hasil konfirmasi](data/Confirmation_Summary.csv).
 
