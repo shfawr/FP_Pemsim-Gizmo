@@ -2,12 +2,11 @@
 
 ## Anggota Kelompok
 
-| No. | Nama | NRP |
-| --- | --- | --- |
-| 1 |Mahirah Yasmin Aulia Mawahib |5025241095|
-| 2 |Shifa Alya Dewi |5025241176|
-| 3 |
-Dyah Utami Kesuma Dewi |5025241186|
+ | Nama | NRP |
+ | --- | --- |
+ |Mahirah Yasmin Aulia Mawahib |5025241095|
+ |Shifa Alya Dewi |5025241176|
+ |Dyah Utami Kesuma Dewi |5025241186|
 
 **Mata kuliah:** Pemodelan dan Simulasi  
 **Tools:** JaamSim 2026-09  
